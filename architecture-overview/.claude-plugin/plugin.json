@@ -1,0 +1,11 @@
+{
+  "name": "architecture-overview",
+  "description": "Analyze a project's codebase and generate an architecture overview with Mermaid diagrams in a single markdown file.",
+  "version": "0.0.1",
+  "keywords": [
+    "architecture",
+    "mermaid",
+    "diagram",
+    "documentation"
+  ]
+}
