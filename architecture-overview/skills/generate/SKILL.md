@@ -1,5 +1,5 @@
 ---
-name: architecture-overview
+name: generate
 description: "Analyze a project's codebase and generate an architecture overview with Mermaid diagrams in a single markdown file. Use when: the user asks for an architecture overview, architecture diagram, project structure analysis, or system design summary."
 argument-hint: "[focus area or specific subsystem]"
 ---
